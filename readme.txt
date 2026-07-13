@@ -4,7 +4,7 @@ Tags: microlearning, lms, courses, quizzes, schools, skills
 Requires at least: 6.2
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.8
 License: GPLv2 or later
 
 Feed-first bite-sized learning platform by BizSkill.
@@ -22,6 +22,12 @@ Version 1 deliberately excludes likes, comments and discussions. The focus is le
 5. Use the automatically created LearnByte frontend pages.
 
 == Changelog ==
+
+= 1.3.8 =
+* Aligned plugin release bookkeeping so the header version, runtime version and stable tag match.
+* Removed schema creation calls from normal Learning Byte save operations.
+* Hardened GitHub release update handling to prefer packaged LearnByte ZIP assets instead of unsafe repository zipballs.
+* Added richer plugin update metadata for the WordPress updater UI.
 
 = 1.3.7 =
 * Fixed quiz evaluation so the result reflects the current attempt, not an earlier passed attempt.
@@ -56,25 +62,3 @@ Version 1 deliberately excludes likes, comments and discussions. The focus is le
 
 = 1.0.0 =
 * Initial Version 1 release.
-
-
-== Changelog ==
-
-= 1.3.7 =
-* Fixed quiz evaluation so the result reflects the current attempt, not an earlier passed attempt.
-* Added strict correct-answer validation and prevents empty answers from receiving marks.
-
-= 1.3.5 =
-* Avoid forced page rewrites during upgrades.
-* Prevent unrelated WordPress revision-hook errors from blocking LearnByte upgrades.
-* Clear stale upgrade notices after a successful upgrade.
-
-= 1.3.0 =
-* Added persistent Learning Byte progress and status tracking.
-* Added Not Started, In Progress, Assessment Pending, Passed and Retry Required states.
-* Added school name and latest assessment result to feed cards.
-* Added Read More for long Learning Bytes.
-* Added proper premium content previews and plan locks.
-* Added Continue and View Result actions.
-* Improved Listen pause/resume controls.
-* Prevented repeated attempts from incorrectly inflating skill scores.

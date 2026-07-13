@@ -2,13 +2,13 @@
 /**
  * Plugin Name: LearnByte
  * Description: Feed-first micro-learning platform by BizSkill. Create organizations, schools, Learning Bytes, auto-checked Quick Checks, courses, certificates and learner skill scores.
- * Version: 1.3.7
+ * Version: 1.3.8
  * Author: BizSkill
  * Text Domain: learnbyte
  */
 if (!defined('ABSPATH')) exit;
 
-define('LEARNBYTE_VERSION','1.3.6');
+define('LEARNBYTE_VERSION','1.3.8');
 define('LEARNBYTE_DB_VERSION','1.3.6');
 define('LEARNBYTE_PATH', plugin_dir_path(__FILE__));
 define('LEARNBYTE_URL', plugin_dir_url(__FILE__));

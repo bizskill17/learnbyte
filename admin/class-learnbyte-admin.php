@@ -171,7 +171,7 @@ class LearnByte_Admin {
 
     static function add_byte(){
         if(!current_user_can('manage_options')) wp_die('Access denied.');
-        check_admin_referer('learnbyte_add_byte'); global $wpdb; $t=LearnByte_DB::tables(); LearnByte_DB::create_tables();
+        check_admin_referer('learnbyte_add_byte'); global $wpdb; $t=LearnByte_DB::tables();
         $d=self::byte_payload();
         if($d['title']===''){ set_transient('learnbyte_admin_error_'.get_current_user_id(),'Title is required.',180); wp_safe_redirect(admin_url('admin.php?page=learnbyte-add-byte')); exit; }
         $inserted=LearnByte_DB::compatible_insert($t['bytes'],[
