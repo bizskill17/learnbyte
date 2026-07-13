@@ -1,0 +1,7 @@
+# Ignore the unpacked release folder that is local to this workspace
+learnbyte-v1.3.7/
+
+# Common local/editor noise
+.DS_Store
+Thumbs.db
+*.log
